@@ -10,3 +10,4 @@
       * [Article 4 — Algorithm Confusion Attacks](Articles/JWT%20Articles/Article%204/Article%204%20-%20Algorithm%20Confusion%20Attacks.md)
   * [CTF](CTF/)
     * [TryHackMe — Include](CTF/Include/include.thm.en.md)
+    * [TryHackMe — Team](CTF/team/Team.md)

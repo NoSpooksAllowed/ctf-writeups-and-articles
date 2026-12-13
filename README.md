@@ -10,6 +10,7 @@ A collection of penetration testing writeups and security articles, built on lab
 **[CTF](CTF/)** — box walkthroughs:
 
 - [TryHackMe — Include](CTF/Include/include.thm.en.md) — two web apps, one chain: Mass Assignment → SSRF on the Node.js portal leaks creds for the SysMon PHP app, then LFI + SSH log poisoning via paramiko → webshell → RCE.
+- [TryHackMe — Team](CTF/team/Team.md) — vhost → LFI → PHP filter chain RCE → reverse shell → SSH key hidden in `sshd_config` → `sudo` command injection → group-writable root cron → SUID bash → root, with CVSS 3.1 scoring.
 
 ---
 
